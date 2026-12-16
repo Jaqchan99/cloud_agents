@@ -1,7 +1,9 @@
 name: AI 每日资讯推送
 
 on:
-  # 不使用 GitHub cron（不可靠），由外部 cron-job.org 通过 API 触发
+  # UTC 01:00 = 北京时间 09:00；workflow_dispatch 保留手动补跑入口
+  schedule:
+    - cron: "0 1 * * *"
   workflow_dispatch:
     inputs:
       force_push:
@@ -18,12 +20,13 @@ jobs:
     name: 推送每日 AI 资讯
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout 代码（含写入权限）
         uses: actions/checkout@v4
         with:
-          token: ${{ secrets.GH_PAT }}
           fetch-depth: 1
 
       - name: 设置 Python 环境
@@ -45,8 +48,8 @@ jobs:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
           PUSH_CHANNEL: "discord"
-          FORCE_PUSH: ${{ github.event.inputs.force_push }}
-          PUSH_TARGET: ${{ github.event.inputs.channel }}
+          FORCE_PUSH: ${{ github.event.inputs.force_push || 'false' }}
+          PUSH_TARGET: ${{ github.event.inputs.channel || 'main' }}
         run: |
           if [ "$FORCE_PUSH" = "true" ]; then
             python scripts/daily_push.py --channel "$PUSH_TARGET" --force
