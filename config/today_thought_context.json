@@ -1,66 +1,54 @@
 {
-  "date": "2026-12-18",
-  "question": "当 AI Agent 开始代你操作账户、执行支付时，金融机构却明确表示“风险自担”——你认为这种责任真空会如何阻碍 Agent 的商业化落地？在责任归属尚未明确之前，企业是否应该主动为 Agent 的行为“兜底”，还是等待监管先划清边界？",
-  "context": "花旗、摩根大通等机构已就 Agent 操作账户发出风险自担警告，而 OpenAI 报告显示企业 Agent 使用量正在翻倍。技术采用速度与法律责任框架之间的脱节，正在成为 Agent 从试点走向规模部署的关键瓶颈，这直接决定了哪些场景可以“放手让 Agent 做”，哪些必须保留人工确认。",
+  "date": "2026-12-19",
+  "question": "当 AI Agent 开始代替人做实验设计、生成科研假设，甚至代管资金账户时，企业或机构该如何划定“人类必须介入”的决策边界——哪些环节必须保留人工确认，哪些可以放心交给 Agent 自主执行？",
+  "context": "Anthropic 让 Claude 生成数万条生物学“猜想”并请科学家验证，OpenAI 量化人类对 Agent 研究过程的监督频率，同时金融机构警告客户 Agent 代管资金风险自负——三件事共同指向同一个核心矛盾：Agent 自主性越强，责任归属与监督机制越模糊。谁来决定这条边界，直接决定了 Agent 能否在科研、金融等高价值场景中规模化落地。",
   "related_articles": [
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "source": "The Verge AI",
+      "link": ""
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI Blog",
+      "link": ""
+    },
     {
       "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
       "source": "The Verge AI",
-      "link": ""
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "source": "The Verge AI",
-      "link": ""
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "source": "OpenAI Blog",
       "link": ""
     }
   ],
   "all_articles": [
     {
-      "title": "OpenAI thinks AI agents need to get simpler",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "source": "HuggingFace Blog",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "ai_summary": "HuggingFace 发布 Qwen4 harness 适配器方案，通过单个 LoRA 适配器即可在不同推理强度下高效完成 Agentic 编程任务。该方案降低了部署与切换成本，对开源模型在代码 Agent 场景的落地具有实用价值。"
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "ai_summary": "OpenAI 高管 Thibault Sottiaux 在访谈中提出，AI Agent 的发展方向应当是“更简单”，而非堆叠更多复杂能力。文章回顾了 Agent 行业从概念验证到部署的演进，并讨论了简化架构对可靠性和可用性的意义。这反映了头部厂商对 Agent 落地路径的反思，值得关注其对行业技术路线的影响。"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "ai_summary": "Anthropic 称其 Claude AI Agent 已在生物学领域生成数万条潜在发现，现邀请人类科学家在真实环境中验证这些“猜想”。这体现了 AI Agent 从辅助工具向科研假设生成者的角色延伸，也凸显了人机协作验证的重要性。"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI Blog",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "ai_summary": "OpenAI 发布研究，量化人类对 Agent 介导的 AI 研究过程的监督程度，追踪 Codex 在设计实验时所做的决策以及研究者识别这些决策的频率。该工作为 AI Agent 能力评估与人类监督机制提供了可度量的框架。"
     },
     {
       "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
       "source": "The Verge AI",
       "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "ai_summary": "花旗、美国银行、摩根大通等金融机构已向客户发出警告：若授权 AI Agent 操作账户，风险需自行承担。文章指出，当 Agent 代用户进行支付或购物时，责任归属在法律上仍属空白。这揭示了 Agent 商业化落地中亟待解决的责任与合规问题。"
+      "ai_summary": "花旗、美国银行、摩根大通等金融机构已警告客户：若将账户权限交给 AI Agent，风险需自行承担。文章探讨了 AI Agent 代管资金时责任归属的法律空白，是 Agent 商业化落地中亟待解决的关键问题。"
     },
     {
-      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "source": "Hacker News",
-      "link": "https://www.impulselabs.ai/",
-      "ai_summary": "Impulse Labs 在 Hacker News 展示了其 ML 工程师 Agent，声称在 OpenAI 的 MLE-bench 基准上取得领先成绩。该 Agent 面向机器学习工程任务自动化，体现了 Agent 在专业工程场景中的能力突破。社区讨论热度较高，值得关注其后续评测与复现情况。"
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "ai_summary": "Meta 的 Muse Agent 现已支持生成图像和视频，并可在 Meta 旗下各社交应用中分享。这意味着多模态生成能力正直接嵌入社交平台的分发链路。文章同时提醒，节日期间可能出现大量低质量 AI 生成内容（AI slop）。"
-    },
-    {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "ai_summary": "Pocket 宣布已售出 60 万台设备，年化营收达 2 亿美元，并正准备推出面向工作自动化的 Agent。软件收入已占其总营收的 30% 至 40%，显示硬件厂商正加速向 Agent 软件服务转型。这是 AI Agent 进入办公自动化场景的一个商业化样本。"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "source": "OpenAI Blog",
-      "link": "https://openai.com/index/enterprise-ai-in-2027",
-      "ai_summary": "OpenAI 报告称 2026 年企业 AI 使用量翻倍以上，Agent 已扩散至多个行业。文章对比了前沿企业与落后企业之间的差距，并给出面向 2027 年“Agent 化企业”的准备建议。该报告为观察企业级 Agent 采用趋势提供了官方数据视角。"
-    },
-    {
-      "title": "Show HN: FusionAuth Experimental Agent Sandbox",
-      "source": "Hacker News",
-      "link": "https://free-tier-control-plane-production.up.railway.app/",
-      "ai_summary": "FusionAuth 在 Hacker News 发布了一个实验性的 Agent 沙箱，用于在受控环境中测试 Agent 行为。该项目关注 Agent 运行时的隔离与权限控制，属于 Agent 基础设施方向的探索。目前社区互动较少，可作为 Agent 安全沙箱的参考实现关注。"
+      "ai_summary": "Pocket 宣布已售出 60 万台设备，年化营收达 2 亿美元，并正准备推出面向工作自动化的 AI Agent。硬件与软件结合的模式显示 Agent 正从纯软件向多形态终端扩展，软件收入占比已达 30%-40%。"
     }
   ],
   "answered": false

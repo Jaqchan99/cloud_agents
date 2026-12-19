@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-19",
+  "language": "zh",
+  "article_count": 5,
+  "themes": [
+    {
+      "name": "Agent 科研：从工具到假设生成者，监督成为新瓶颈",
+      "articles": [
+        {
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "source": "The Verge AI",
+          "ai_summary": "Anthropic 称其 Claude AI Agent 已在生物学领域生成数万条潜在发现，现邀请人类科学家在真实环境中验证这些“猜想”。这体现了 AI Agent 从辅助工具向科研假设生成者的角色延伸，也凸显了人机协作验证的重要性。"
+        },
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "link": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "OpenAI Blog",
+          "ai_summary": "OpenAI 发布研究，量化人类对 Agent 介导的 AI 研究过程的监督程度，追踪 Codex 在设计实验时所做的决策以及研究者识别这些决策的频率。该工作为 AI Agent 能力评估与人类监督机制提供了可度量的框架。"
+        }
+      ],
+      "narrative": "两家头部实验室同时把 Agent 推向科研生产环节：Anthropic 让 Claude 批量生成生物学猜想并交由人类验证，OpenAI 则开始量化人类对 Agent 实验决策的识别率。共同指向一个变化——Agent 的输出规模已超出人类逐条审查的能力，监督本身从伦理姿态变成了需要工程化度量的系统指标。",
+      "tension": "Anthropic 以“数万条发现”的规模展示 Agent 生产力，而 OpenAI 的研究恰恰暗示研究者难以识别 Agent 的关键决策——规模化产出与可监督性之间存在结构性张力。"
+    },
+    {
+      "name": "Agent 落地：能力在扩张，责任与权限边界仍空白",
+      "articles": [
+        {
+          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+          "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "source": "The Verge AI",
+          "ai_summary": "花旗、美国银行、摩根大通等金融机构已警告客户：若将账户权限交给 AI Agent，风险需自行承担。文章探讨了 AI Agent 代管资金时责任归属的法律空白，是 Agent 商业化落地中亟待解决的关键问题。"
+        },
+        {
+          "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+          "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "source": "TechCrunch AI",
+          "ai_summary": "Pocket 宣布已售出 60 万台设备，年化营收达 2 亿美元，并正准备推出面向工作自动化的 AI Agent。硬件与软件结合的模式显示 Agent 正从纯软件向多形态终端扩展，软件收入占比已达 30%-40%。"
+        }
+      ],
+      "narrative": "Agent 的商业化正沿两条路径加速：Pocket 用 60 万台硬件终端和 2 亿美元年化营收证明 Agent 可以承载真实付费场景，而银行则在同一时间把 Agent 代管资金的风险整体推给用户。能力与终端形态的扩张速度，明显快于责任归属规则的建立速度。",
+      "tension": "一边是厂商把 Agent 包装成可规模化销售的生产力产品，一边是金融机构明确声明用户自担风险——商业化叙事与责任分配之间存在直接冲突。"
+    },
+    {
+      "name": "开源 Agent 基础设施：从模型能力转向部署效率",
+      "articles": [
+        {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "HuggingFace Blog",
+          "ai_summary": "HuggingFace 发布 Qwen4 harness 适配器方案，通过单个 LoRA 适配器即可在不同推理强度下高效完成 Agentic 编程任务。该方案降低了部署与切换成本，对开源模型在代码 Agent 场景的落地具有实用价值。"
+        }
+      ],
+      "narrative": "开源侧的竞争焦点正从“模型能不能做 Agent”转向“Agent 能不能低成本稳定运行”：单一 LoRA 适配器覆盖多档推理强度，意味着 harness 层的工程优化开始决定开源模型的落地经济性。",
+      "tension": null
+    }
+  ],
+  "key_signal": "今天最重要的变化是：AI Agent 的能力扩张已经跑在治理前面——科研端出现数万条待验证的自动生成假设，金融端出现无人承担的责任空白，而开源侧则用工程手段把 Agent 部署成本压到可规模化。",
+  "cross_theme_connection": "三个主题共享同一条主线：Agent 正从演示走向生产系统，于是瓶颈从模型能力转移到监督、责任与部署成本；OpenAI 的监督度量与银行的免责声明，本质上是同一问题的两种应对——当 Agent 自主行动规模扩大，人类如何保留控制权与追责路径。"
+}
