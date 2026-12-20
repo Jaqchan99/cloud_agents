@@ -1,22 +1,17 @@
 {
-  "date": "2026-12-19",
-  "question": "当 AI Agent 开始代替人做实验设计、生成科研假设，甚至代管资金账户时，企业或机构该如何划定“人类必须介入”的决策边界——哪些环节必须保留人工确认，哪些可以放心交给 Agent 自主执行？",
-  "context": "Anthropic 让 Claude 生成数万条生物学“猜想”并请科学家验证，OpenAI 量化人类对 Agent 研究过程的监督频率，同时金融机构警告客户 Agent 代管资金风险自负——三件事共同指向同一个核心矛盾：Agent 自主性越强，责任归属与监督机制越模糊。谁来决定这条边界，直接决定了 Agent 能否在科研、金融等高价值场景中规模化落地。",
+  "date": "2026-12-20",
+  "question": "当 AI Agent 开始批量生成科研假设（如 Claude 的数千条生物学“发现”），而人类验证能力成为瓶颈时，我们应如何设计人机协作机制，才能让 Agent 的产出既不被低效验证淹没，也不因验证不足而损害科学可信度？",
+  "context": "Anthropic 邀请科学家验证 Claude 生成的数万条生物学猜想，OpenAI 则量化了研究人员对 Codex 实验决策的监督程度。这标志着 Agent 正从执行工具转向假设生成者，但人类验证的吞吐量与可信度问题将直接决定这类应用能否真正落地。",
   "related_articles": [
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "source": "The Verge AI",
-      "link": ""
+      "link": "https://www.theverge.com/ai-artificial-intelligence"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "source": "OpenAI Blog",
-      "link": ""
-    },
-    {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "source": "The Verge AI",
-      "link": ""
+      "link": "https://openai.com/blog"
     }
   ],
   "all_articles": [
@@ -24,31 +19,37 @@
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "source": "HuggingFace Blog",
       "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "ai_summary": "HuggingFace 发布 Qwen4 harness 适配器方案，通过单个 LoRA 适配器即可在不同推理强度下高效完成 Agentic 编程任务。该方案降低了部署与切换成本，对开源模型在代码 Agent 场景的落地具有实用价值。"
+      "ai_summary": "HuggingFace 发布 Qwen4 harness adapters，提出用单个 LoRA 适配器即可在不同推理强度下高效完成 Agentic 编程任务。该方案降低了为不同推理档位分别维护适配器的成本，对开源模型在代码 Agent 场景的落地具有实用价值。"
     },
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "source": "The Verge AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "ai_summary": "Anthropic 称其 Claude AI Agent 已在生物学领域生成数万条潜在发现，现邀请人类科学家在真实环境中验证这些“猜想”。这体现了 AI Agent 从辅助工具向科研假设生成者的角色延伸，也凸显了人机协作验证的重要性。"
+      "ai_summary": "Anthropic 称其 Claude AI Agent 在生物学领域生成了数万条潜在“发现”，现邀请人类科学家在真实实验中验证这些猜想。这体现了 AI Agent 从辅助工具向科研假设生成者的角色延伸，也凸显了人机协作验证机制的重要性。"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "source": "OpenAI Blog",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "ai_summary": "OpenAI 发布研究，量化人类对 Agent 介导的 AI 研究过程的监督程度，追踪 Codex 在设计实验时所做的决策以及研究者识别这些决策的频率。该工作为 AI Agent 能力评估与人类监督机制提供了可度量的框架。"
+      "ai_summary": "OpenAI 发布研究，量化人类在 AI 研究中的监督程度，追踪 Codex 在设计实验时做出的决策以及研究人员识别这些决策的频率。该工作为评估 Agent 自主性与人类可控性之间的平衡提供了可测量的框架，对 AI Agent 能力评估与安全治理有参考意义。"
     },
     {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "title": "The year AI got better, and the backlash got worse",
       "source": "The Verge AI",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "ai_summary": "花旗、美国银行、摩根大通等金融机构已警告客户：若将账户权限交给 AI Agent，风险需自行承担。文章探讨了 AI Agent 代管资金时责任归属的法律空白，是 Agent 商业化落地中亟待解决的关键问题。"
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "ai_summary": "The Verge 年终回顾播客讨论 2026 年 AI 能力持续提升的同时，公众反弹与质疑也在加剧。内容涵盖 Anthropic、OpenAI、英伟达等关键玩家的年度动向，适合作为理解行业情绪与舆论走向的宏观参考。"
     },
     {
       "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "ai_summary": "Pocket 宣布已售出 60 万台设备，年化营收达 2 亿美元，并正准备推出面向工作自动化的 AI Agent。硬件与软件结合的模式显示 Agent 正从纯软件向多形态终端扩展，软件收入占比已达 30%-40%。"
+      "ai_summary": "Pocket 宣布已售出 60 万台设备，年化营收达 2 亿美元，并正准备推出面向工作自动化的 AI Agent。硬件厂商向 Agent 软件层延伸，反映出 AI Agent 正成为消费级硬件公司寻找新增长点的关键方向。"
+    },
+    {
+      "title": "SSHush – a policy-aware SSH agent",
+      "source": "Hacker News",
+      "link": "https://sshu.sh/",
+      "ai_summary": "SSHush 是一个带策略感知能力的 SSH agent 工具，在 Hacker News 上获得 52 分和 17 条评论。它属于开发者基础设施类项目，与 AI Agent 无直接关联，但在 Agent 安全与权限管理语境下有一定借鉴意义。"
     }
   ],
   "answered": false

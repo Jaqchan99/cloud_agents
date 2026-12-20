@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-20",
+  "language": "zh",
+  "article_count": 6,
+  "themes": [
+    {
+      "name": "Agent 自主性的边界：从生成假设到人类监督",
+      "articles": [
+        {
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "source": "The Verge AI",
+          "ai_summary": "Anthropic 称其 Claude AI Agent 在生物学领域生成了数万条潜在“发现”，现邀请人类科学家在真实实验中验证这些猜想。这体现了 AI Agent 从辅助工具向科研假设生成者的角色延伸，也凸显了人机协作验证机制的重要性。"
+        },
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "link": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "OpenAI Blog",
+          "ai_summary": "OpenAI 发布研究，量化人类在 AI 研究中的监督程度，追踪 Codex 在设计实验时做出的决策以及研究人员识别这些决策的频率。该工作为评估 Agent 自主性与人类可控性之间的平衡提供了可测量的框架，对 AI Agent 能力评估与安全治理有参考意义。"
+        }
+      ],
+      "narrative": "两家头部实验室同时把 Agent 推进到科研生产环节：Anthropic 让 Claude 批量生成生物学假设并交由人类实验验证，OpenAI 则反过来量化人类在 Agent 研究流程中实际能识别多少决策。共同指向一个转折——Agent 的输出规模已超出人类逐条审阅的能力，行业开始从“能不能做”转向“人类还能不能跟上”。",
+      "tension": "Anthropic 以“数万条待验证发现”展示 Agent 的产出规模，OpenAI 的研究却暗示人类监督在 Agent 决策链中可能大量漏检；一方在放大自主产出，一方在揭示监督缺口，两者对“人类在环”的实际有效性给出了相反基调。"
+    },
+    {
+      "name": "Agent 工程化：从适配器降本到硬件厂商抢滩",
+      "articles": [
+        {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "HuggingFace Blog",
+          "ai_summary": "HuggingFace 发布 Qwen4 harness adapters，提出用单个 LoRA 适配器即可在不同推理强度下高效完成 Agentic 编程任务。该方案降低了为不同推理档位分别维护适配器的成本，对开源模型在代码 Agent 场景的落地具有实用价值。"
+        },
+        {
+          "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+          "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "source": "TechCrunch AI",
+          "ai_summary": "Pocket 宣布已售出 60 万台设备，年化营收达 2 亿美元，并正准备推出面向工作自动化的 AI Agent。硬件厂商向 Agent 软件层延伸，反映出 AI Agent 正成为消费级硬件公司寻找新增长点的关键方向。"
+        }
+      ],
+      "narrative": "Agent 正在从演示走向可规模化交付：开源侧用单个 LoRA 适配器覆盖全部推理档位，压缩多档位维护成本；消费硬件侧则把 60 万台设备存量转化为工作自动化 Agent 的分发渠道。两条路径共同说明竞争焦点已从模型能力转向“以多低成本把 Agent 铺到真实工作流里”。",
+      "tension": null
+    },
+    {
+      "name": "能力上行、信任下行：2026 年的舆论背离",
+      "articles": [
+        {
+          "title": "The year AI got better, and the backlash got worse",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "source": "The Verge AI",
+          "ai_summary": "The Verge 年终回顾播客讨论 2026 年 AI 能力持续提升的同时，公众反弹与质疑也在加剧。内容涵盖 Anthropic、OpenAI、英伟达等关键玩家的年度动向，适合作为理解行业情绪与舆论走向的宏观参考。"
+        },
+        {
+          "title": "SSHush – a policy-aware SSH agent",
+          "link": "https://sshu.sh/",
+          "source": "Hacker News",
+          "ai_summary": "SSHush 是一个带策略感知能力的 SSH agent 工具，在 Hacker News 上获得 52 分和 17 条评论。它属于开发者基础设施类项目，与 AI Agent 无直接关联，但在 Agent 安全与权限管理语境下有一定借鉴意义。"
+        }
+      ],
+      "narrative": "The Verge 的年终判断是能力与反弹同步放大，而 SSHush 这类“策略感知”工具的走红则从开发者侧呼应了同一诉求：当自动化代理被赋予更多权限，权限约束与可审计性成为刚需，而非可选项。舆论层面的不信任，正在具体化为工程层面的策略与治理设计。",
+      "tension": null
+    }
+  ],
+  "key_signal": "今天最重要的变化是：AI Agent 的产出规模已超过人类逐条审阅的能力，行业被迫从“证明 Agent 能做”转向“量化人类还能监督多少”，监督机制本身开始成为可测量、可竞争的产品能力。",
+  "cross_theme_connection": "科研 Agent 的“数万条假设待验证”与 OpenAI 的监督漏检研究，直接解释了年终回顾中“能力上行、反弹下行”的舆论背离；而 Qwen4 单适配器降本与 Pocket 的硬件分发，则意味着 Agent 正以更低成本铺向真实工作流，进一步放大了对策略感知与权限治理（如 SSHush 所代表的方向）的需求。"
+}
