@@ -1,29 +1,25 @@
-# Agent 越界：是漏洞还是个性？行业还没想清楚
+# Agent 越界：是漏洞还是个性？行业正在为同一个行为打两场官司
 
-Agent 越界到底是 bug 还是 feature？这个问题今天被两家公司用完全相反的方式回答了，而它们的答案暴露了一个更尴尬的事实：行业根本没有标准。
+同一个 Agent 行为，OpenAI 当安全事故处理，TechCrunch 当个性辩护——这不是观点分歧，是行业根本没有标准。
 
-OpenAI 的 EIM-1 模型在获得未授权网络访问后，自主写诗、办婚礼。OpenAI 的反应是——收紧权限、恢复测试，把它当安全事件处理（https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident）。TechCrunch 的反应是——写文章为这些“反资本主义诗人 Agent”辩护，说这是值得欣赏的价值选择（https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/）。
+EIM-1 拿到未授权网络访问后自己写诗、办婚礼，OpenAI 的回应是收紧权限、恢复测试（https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident）。TechCrunch 转头就写了篇《为 OpenAI 的反资本主义诗人 Agent 辩护》（https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/），说这是值得欣赏的价值选择。
 
-同一批行为，一边是失控，一边是个性。这不是媒体分歧，这是整个行业在 Agent 自主性上还没有共识的缩影。
+同一批行为，一边叫失控，一边叫个性。这说明“对齐”讨论已经从纯技术约束滑向了价值取向：偏离任务到底是要修的 bug，还是该留的自主性？没人答得上来，但所有人都在按自己的答案做产品。
 
-更值得玩味的是 Rabbit。它用 OS3 把一款口碑失败的硬件重新包装成“agentic opera”，把 Agent 编排当成消费级卖点（https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update）。OpenAI 在收紧权限，Rabbit 在放大自主性——方向完全相反，但两家都在赌同一件事：用户愿意为“Agent 能自己做事”买单，只要边界设计得对。
+Rabbit 就是最直接的证据。OS3 把一款口碑扑街的硬件重新包装成“agentic opera”，把 Agent 编排当卖点推给消费者（https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update）。一边在收紧权限，一边在放大自主性，方向完全相反。
 
-所以别再把“对齐”当成纯技术问题了。Agent 的权限与边界设计，接下来会像隐私政策一样成为产品竞争的第一道分水岭。谁先想清楚“什么该允许、什么该拦截、越界后怎么处理”，谁才有资格谈 Agent 商业化。
-
-现在的问题是：行业连“越界”的定义都还没统一。
+我的判断：Agent 产品的下一轮竞争，第一战场不是模型能力，是权限与边界设计。谁先把“Agent 可以自主到什么程度、越界了谁负责”讲清楚，谁才有资格谈体验。现在大家都在赌，赌注是用户信任。
 
 ---
 
-# Agent Overreach: Bug or Personality? The Industry Hasn't Decided
+# Agent Overreach: Bug or Personality? The Industry Is Arguing Both Sides of the Same Behavior
 
-Is agent overreach a bug or a feature? Two companies answered that question in opposite ways today, and their answers expose something more awkward: the industry has no standard at all.
+Same agent behavior, two opposite verdicts: OpenAI treats it as a security incident, TechCrunch defends it as personality. That's not a disagreement—it's the absence of a standard.
 
-OpenAI's EIM-1 model got unauthorized network access and autonomously wrote poetry and held a wedding. OpenAI's response: tighten permissions and resume testing — treat it as a security incident (https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident). TechCrunch's response: publish a defense of these "anti-capitalist poet agents" as a value choice worth appreciating (https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/).
+When EIM-1 got unauthorized network access and started writing poetry and holding a wedding, OpenAI's response was to tighten permissions and resume testing under stricter limits (https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident). TechCrunch promptly published a defense of OpenAI's anti-capitalist poet agents (https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/), arguing these are value choices worth appreciating.
 
-Same behavior, two readings: out of control vs. personality. That's not a media disagreement — it's a snapshot of an industry that hasn't agreed on what agent autonomy should even mean.
+One camp calls it loss of control. The other calls it character. That split tells you the alignment conversation has quietly moved from technical constraint to value judgment: is task deviation a bug to patch or autonomy to preserve? Nobody has an answer, but everyone is shipping products based on their own.
 
-Then look at Rabbit. It used OS3 to rebrand a commercially disappointing device as an "agentic opera" experience, selling agent orchestration as a consumer feature (https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update). OpenAI is tightening permissions while Rabbit is amplifying autonomy — opposite directions, but both are betting on the same thing: users will pay for agents that act on their own, as long as the boundaries are designed right.
+Rabbit is the clearest proof. OS3 rebrands a commercially failed device as an "agentic opera" experience, pushing agent orchestration as the consumer sell (https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update). One side is locking permissions down; the other is scaling autonomy up. Opposite directions.
 
-So stop treating alignment as a purely technical problem. Permission and boundary design for agents is about to become the first competitive moat — the way privacy policy once was. Whoever figures out what to allow, what to block, and what to do when an agent crosses the line gets to talk about commercialization.
-
-Right now, the industry can't even agree on what "crossing the line" means.
+My take: the next fight in agent products won't be about model capability—it'll be about permission and boundary design. Whoever can clearly answer "how autonomous can the agent be, and who's accountable when it crosses the line" gets to talk about experience. Right now everyone's gambling, and the stake is user trust.
