@@ -1,7 +1,7 @@
 """
 Discord 命令处理脚本 - 由 GitHub Actions 每 15 分钟触发
 轮询频道消息，处理用户命令，配置变更自动 commit 持久化
-同时作为每日推送守卫：检测当天是否已推送，若漏推则全天任意时刻补发
+日报补发由 daily_push.yml 的定时任务负责
 
 支持双频道：主频道（生产）和测试频道（隔离配置）
 """
@@ -32,8 +32,6 @@ TEST_LAST_MSG_ID_PATH = Path(__file__).parent.parent / "config" / "last_discord_
 TEST_LAST_PUSH_DATE_PATH = Path(__file__).parent.parent / "config" / "last_push_date_test.txt"
 TEST_THOUGHT_CONTEXT_PATH = Path(__file__).parent.parent / "config" / "today_thought_context_test.json"
 
-PUSH_GUARD_START_BJ = 8
-PUSH_GUARD_END_BJ = 23
 
 
 def _resolve_channel(channel: str) -> dict:
@@ -44,7 +42,6 @@ def _resolve_channel(channel: str) -> dict:
             "last_push_date_path": TEST_LAST_PUSH_DATE_PATH,
             "thought_context_path": TEST_THOUGHT_CONTEXT_PATH,
             "channel_id_env": "DISCORD_TEST_CHANNEL_ID",
-            "skip_guard": True,
         }
     return {
         "config_path": CONFIG_PATH,
@@ -52,50 +49,7 @@ def _resolve_channel(channel: str) -> dict:
         "last_push_date_path": LAST_PUSH_DATE_PATH,
         "thought_context_path": THOUGHT_CONTEXT_PATH,
         "channel_id_env": "DISCORD_CHANNEL_ID",
-        "skip_guard": False,
     }
-
-
-def get_beijing_date_str() -> str:
-    now = datetime.now(timezone.utc) + timedelta(hours=8)
-    return str(now.date())
-
-
-def get_beijing_hour() -> int:
-    now = datetime.now(timezone.utc) + timedelta(hours=8)
-    return now.hour
-
-
-def check_and_trigger_daily_push():
-    """守卫检测：北京时间 08:00-23:00 内若今天还没推送，直接补发"""
-    bj_hour = get_beijing_hour()
-    if not (PUSH_GUARD_START_BJ <= bj_hour < PUSH_GUARD_END_BJ):
-        print(f"[Guard] 当前北京时间 {bj_hour}:xx，不在守卫窗口（08-23），跳过")
-        return
-
-    today = get_beijing_date_str()
-    already_pushed = False
-    if LAST_PUSH_DATE_PATH.exists():
-        last = LAST_PUSH_DATE_PATH.read_text().strip()
-        already_pushed = (last == today)
-
-    if already_pushed:
-        print(f"[Guard] 今天（{today}）已推送 ✅")
-        return
-
-    print(f"[Guard] ⚠️  今天（{today}）尚未推送！北京时间 {bj_hour}:xx，开始补发...")
-    try:
-        from daily_push import run_daily_push
-        run_daily_push(force=False, channel="main")
-        print("[Guard] ✅ 补发成功")
-    except Exception as e:
-        import traceback
-        print(f"[Guard] ❌ 补发失败: {e}")
-        traceback.print_exc()
-        try:
-            send_message(f"⚠️ **AI News Bot**：今日早报补发失败，请手动触发 GitHub Actions。\n错误：`{e}`")
-        except Exception:
-            pass
 
 
 def load_config(config_path: Path) -> dict:
@@ -409,19 +363,14 @@ def handle_command(text: str, config: dict, channel: str = "main",
 
 
 def run_handler(channel: str = "main"):
-    """轮询并处理新消息，同时执行每日推送守卫检测"""
+    """轮询并处理新消息"""
     ch = _resolve_channel(channel)
     config_path = ch["config_path"]
     last_msg_id_path = ch["last_msg_id_path"]
     last_push_date_path = ch["last_push_date_path"]
     channel_id_env = ch["channel_id_env"]
-    skip_guard = ch["skip_guard"]
 
     print(f"[Handler] 开始处理 Discord 消息 (channel={channel})...")
-
-    # 每日推送守卫（仅生产频道）
-    if not skip_guard:
-        check_and_trigger_daily_push()
 
     my_user_id = get_user_id()
     last_msg_id = load_last_msg_id(last_msg_id_path)

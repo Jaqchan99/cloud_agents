@@ -1,9 +1,9 @@
 name: AI 每日资讯推送
 
 on:
-  # UTC 01:00 = 北京时间 09:00；workflow_dispatch 保留手动补跑入口
+  # 外部定时器负责 09:00；GitHub 在 09:30 尝试补发。
   schedule:
-    - cron: "0 1 * * *"
+    - cron: "30 1 * * *"
   workflow_dispatch:
     inputs:
       force_push:
@@ -14,6 +14,10 @@ on:
         description: "推送目标频道（main=生产, test=测试）"
         required: false
         default: "main"
+
+concurrency:
+  group: daily-push-${{ github.event.inputs.channel || 'main' }}
+  cancel-in-progress: false
 
 jobs:
   daily-push:
@@ -27,18 +31,38 @@ jobs:
       - name: Checkout 代码（含写入权限）
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 1
 
+      - name: 检查今日推送状态
+        id: guard
+        env:
+          FORCE_PUSH: ${{ github.event.inputs.force_push || 'false' }}
+          PUSH_TARGET: ${{ github.event.inputs.channel || 'main' }}
+        run: |
+          state=config/last_push_date.txt
+          if [ "$PUSH_TARGET" = "test" ]; then state=config/last_push_date_test.txt; fi
+          today=$(TZ=Asia/Shanghai date +%F)
+          if [ "$FORCE_PUSH" != "true" ] && [ -f "$state" ] && [ "$(cat "$state")" = "$today" ]; then
+            echo "今日已推送，跳过日报和 Insight"
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: 设置 Python 环境
+        if: steps.guard.outputs.run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: "pip"
 
       - name: 安装依赖
+        if: steps.guard.outputs.run == 'true'
         run: pip install -r requirements.txt
 
       - name: 运行每日推送
+        if: steps.guard.outputs.run == 'true'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
@@ -58,6 +82,7 @@ jobs:
           fi
 
       - name: 运行 Insight Engine 深度解读
+        if: steps.guard.outputs.run == 'true'
         continue-on-error: true
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
@@ -66,13 +91,15 @@ jobs:
         run: python scripts/insight_engine_run.py
 
       - name: 保存推送状态
+        if: steps.guard.outputs.run == 'true'
         run: |
           git config user.name "AI News Bot"
           git config user.email "bot@github-actions"
-          git add config/last_push_date.txt config/last_push_date_test.txt \
-                  config/today_thought_context.json \
-                  config/today_thought_context_test.json \
-                  config/insight_cache/ output/insight/ 2>/dev/null || true
+          for path in config/last_push_date.txt config/last_push_date_test.txt \
+                      config/today_thought_context.json config/today_thought_context_test.json \
+                      config/insight_cache/ output/insight/; do
+            if [ -e "$path" ]; then git add -- "$path"; fi
+          done
           if git diff --staged --quiet; then
             echo "无状态变更"
           else

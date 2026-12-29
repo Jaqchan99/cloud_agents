@@ -3,11 +3,28 @@ AI 处理模块 - 使用 DeepSeek API 对新闻进行摘要、筛选和格式化
 """
 import os
 import json
+from collections import defaultdict, deque
 from openai import OpenAI
 from prompts import get
 
 DEEPSEEK_BASE_URL = "https://api.deepseek.com"
 DEEPSEEK_MODEL = "deepseek-chat"
+
+
+def select_candidate_articles(articles: list[dict], limit: int = 60) -> list[dict]:
+    """轮流从各来源取候选，避免单一高频来源占满输入。"""
+    sources = defaultdict(deque)
+    for article in articles:
+        sources[article.get("source", "unknown")].append(article)
+    candidates = []
+    while sources and len(candidates) < limit:
+        for source in list(sources):
+            if len(candidates) >= limit:
+                break
+            candidates.append(sources[source].popleft())
+            if not sources[source]:
+                del sources[source]
+    return candidates
 
 
 def get_client() -> OpenAI:
@@ -30,6 +47,7 @@ def select_and_summarize(articles: list[dict], config: dict) -> list[dict]:
     """
     if not articles:
         return []
+    articles = select_candidate_articles(articles)
 
     lang = config.get("language", "zh")
     max_items = config.get("max_items", 8)
@@ -59,6 +77,20 @@ def select_and_summarize(articles: list[dict], config: dict) -> list[dict]:
         user_note_str=user_note_str,
         articles_text=articles_text,
     )
+    preferences = "、".join(config.get("include_keywords", []))
+    if lang == "zh":
+        user_prompt += (
+            "\n优先选择有明确发布或重大更新的模型、工具和 AI 产品。"
+            "关注实际用途、能力变化和官方原始链接。保持类别多样，"
+            "减少重复报道和纯概念讨论。"
+            f"偏好关键词仅供排序参考，无需命中：{preferences or '无'}。"
+        )
+    else:
+        user_prompt += (
+            "\nPrioritize concrete model, tool and product releases, practical uses "
+            "and primary sources. Diversify topics. Preference keywords are optional: "
+            + preferences
+        )
 
     client = get_client()
     response = client.chat.completions.create(

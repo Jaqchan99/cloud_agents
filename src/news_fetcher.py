@@ -68,6 +68,73 @@ FEED_SOURCES = [
 HACKER_NEWS_API = "https://hacker-news.firebaseio.com/v0"
 
 
+def fetch_huggingface_models(hours_back: int = 72, limit: int = 20) -> list[dict]:
+    """发现近期创建的开源模型，供日报筛选。"""
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=hours_back)
+    try:
+        response = requests.get(
+            "https://huggingface.co/api/models",
+            params={"sort": "createdAt", "direction": -1, "limit": limit},
+            timeout=15,
+        )
+        response.raise_for_status()
+        articles = []
+        for model in response.json():
+            created = model.get("createdAt") or ""
+            try:
+                published = datetime.fromisoformat(created.replace("Z", "+00:00"))
+                if published.tzinfo is None or published < cutoff:
+                    continue
+            except ValueError:
+                continue
+            name = model.get("id")
+            if name:
+                articles.append({
+                    "title": f"Hugging Face 新模型：{name}",
+                    "link": f"https://huggingface.co/{name}",
+                    "summary": f"任务类型：{model.get('pipeline_tag', '未知')}。请依据模型卡判断价值。",
+                    "source": "Hugging Face Models",
+                    "category": "模型发布",
+                    "pub_date": created,
+                })
+        print(f"[HF Models] 近期模型 {len(articles)} 条")
+        return articles
+    except (requests.RequestException, ValueError, TypeError) as exc:
+        print(f"[HF Models] 获取失败: {exc}")
+        return []
+
+
+def fetch_github_releases(repositories: list[str], hours_back: int = 72) -> list[dict]:
+    """获取配置项目近期的正式版本。"""
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=hours_back)
+    articles = []
+    for repo in repositories:
+        try:
+            response = requests.get(
+                f"https://api.github.com/repos/{repo}/releases",
+                params={"per_page": 5}, timeout=15,
+            )
+            response.raise_for_status()
+            for release in response.json():
+                published = release.get("published_at") or ""
+                if release.get("draft") or release.get("prerelease") or not published:
+                    continue
+                if datetime.fromisoformat(published.replace("Z", "+00:00")) < cutoff:
+                    continue
+                articles.append({
+                    "title": f"{repo} 发布 {release.get('tag_name', '')}",
+                    "link": release["html_url"],
+                    "summary": (release.get("body") or "")[:500],
+                    "source": "GitHub Releases",
+                    "category": "工具发布",
+                    "pub_date": published,
+                })
+        except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
+            print(f"[GitHub Releases] {repo} 获取失败: {exc}")
+    print(f"[GitHub Releases] 近期版本 {len(articles)} 条")
+    return articles
+
+
 def fetch_rss_feed(source: dict, hours_back: int = 24) -> list[dict]:
     """抓取单个 RSS 源的文章，只返回指定小时内的内容"""
     articles = []
@@ -76,6 +143,7 @@ def fetch_rss_feed(source: dict, hours_back: int = 24) -> list[dict]:
     try:
         headers = {"User-Agent": "Mozilla/5.0 (compatible; AINewsBot/1.0)"}
         resp = requests.get(source["url"], headers=headers, timeout=15)
+        resp.raise_for_status()
         feed = feedparser.parse(resp.content)
 
         for entry in feed.entries[:20]:
@@ -111,6 +179,7 @@ def fetch_rss_feed(source: dict, hours_back: int = 24) -> list[dict]:
     except Exception as e:
         print(f"[RSS] 抓取 {source['name']} 失败: {e}")
 
+    print(f"[RSS] {source['name']} 近期文章 {len(articles)} 条")
     return articles
 
 
@@ -214,7 +283,19 @@ def fetch_all_news(config: dict) -> list[dict]:
         hn_articles = fetch_hacker_news_ai(top_n=10)
         all_articles.extend(hn_articles)
 
-    all_articles = filter_by_keywords(all_articles, include_keywords, exclude_keywords)
+    if config.get("include_hf_models", False):
+        all_articles.extend(fetch_huggingface_models(hours_back))
+    all_articles.extend(fetch_github_releases(config.get("release_repositories", []), hours_back))
+
+    before = len(all_articles)
+    # 包含关键词默认用于 AI 排序，显式开启时才作为硬过滤。
+    hard_include = include_keywords if config.get("strict_include_keywords", False) else []
+    all_articles = filter_by_keywords(all_articles, hard_include, exclude_keywords)
+    unique = {}
+    for article in all_articles:
+        unique.setdefault(article["link"].rstrip("/"), article)
+    all_articles = list(unique.values())
+    print(f"[Fetcher] 汇总 {before} 条，过滤去重后 {len(all_articles)} 条")
 
     # 按时间倒序排列，没有时间的排后面
     all_articles.sort(key=lambda x: x.get("pub_date", ""), reverse=True)
