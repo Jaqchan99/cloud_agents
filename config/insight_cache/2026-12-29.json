@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-29",
+  "language": "zh",
+  "article_count": 8,
+  "themes": [
+    {
+      "name": "Anthropic 信任崩塌：隐藏组件、封号指控与用户出走",
+      "articles": [
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News",
+          "ai_summary": "Anthropic 工程师在社交媒体上确认 Claude Desktop 中植入了“木马”式隐藏检测组件，引发 HN 大规模讨论（765 条评论、2927 分）。这一事件直接冲击 Claude 桌面产品的用户信任，是本周 AI 产品安全领域最受关注的争议。"
+        },
+        {
+          "title": "Anthropic is stealing researchers' work and banning their accounts?",
+          "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "source": "Hacker News",
+          "ai_summary": "有研究者指控 Anthropic 窃取研究人员成果并封禁其账号，相关推文在 HN 获得 535 条评论、1834 分的高热度。该争议与 Claude Desktop 隐藏组件事件叠加，使 Anthropic 的产品伦理与用户政策成为焦点。"
+        },
+        {
+          "title": "Time to DeClaude",
+          "link": "https://de-claude.net/",
+          "source": "Hacker News",
+          "ai_summary": "“DeClaude”网站呼吁用户卸载或迁移出 Claude 生态，在 HN 获得 267 条评论、1238 分，是本周热度最高的社区行动之一。它反映出 Claude Desktop 隐藏检测与账号封禁争议已转化为实际的用户流失压力。"
+        },
+        {
+          "title": "Check if Claude Desktop's hidden device check ran on your computer",
+          "link": "https://github.com/LayoutXML/Umber-Finch-check",
+          "source": "Hacker News",
+          "ai_summary": "开源工具 Umber-Finch-check 可检测 Claude Desktop 的隐藏设备检查是否在你的电脑上运行过，HN 得分 694、评论 237。它为普通用户提供了自查手段，是围绕 Claude 桌面端隐私争议的实用配套工具。"
+        },
+        {
+          "title": "Fraude – Anthropic Wall of Shame",
+          "link": "https://edison-land.github.io/fraude/?lang=en",
+          "source": "Hacker News",
+          "ai_summary": "“Fraude”网站以“耻辱墙”形式汇总 Anthropic 相关的欺诈与不当行为指控，HN 得分 408、评论 86。该页面是社区对 Anthropic 争议事件的集中记录，可作为追踪后续进展的入口。"
+        }
+      ],
+      "narrative": "Anthropic 的信任危机已从单一技术争议演变为社区动员：工程师自曝 Claude Desktop 隐藏检测组件，叠加研究者封号指控，迅速催生自查工具、耻辱墙与“DeClaude”迁移倡议。这标志着 AI 产品的隐私与伦理问题正从抽象讨论转为可执行的用户反制行动，厂商透明度成为新的竞争门槛。",
+      "tension": "Anthropic 工程师公开确认隐藏组件，可被解读为主动披露或内部吹哨，但社区舆论几乎一致将其定性为“木马”植入；同时，关于“窃取研究成果并封号”的指控目前仍停留在研究者单方陈述，缺乏 Anthropic 的正式回应，事实与情绪在传播中高度混杂。"
+    },
+    {
+      "name": "模型厂商主动加装安全护栏：从能力竞赛转向风险控制",
+      "articles": [
+        {
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-weakening-cryptography/",
+          "source": "TechCrunch AI",
+          "ai_summary": "Google 宣布为 Gemini 增加防护机制，防止模型在生成代码时削弱加密实现。这是主流模型厂商针对高风险能力主动加装安全护栏的具体产品更新，对开发者使用 Gemini 编写安全相关代码有直接影响。"
+        }
+      ],
+      "narrative": "Google 为 Gemini 加装防削弱加密的护栏，表明头部厂商开始将安全约束嵌入模型的产品行为层，而非仅依赖事后审查。这是对“模型生成代码可能引入隐蔽安全缺陷”这一高风险场景的直接回应，也预示着安全能力将成为模型产品的差异化卖点。",
+      "tension": null
+    },
+    {
+      "name": "AI 代理进入日常场景：从演示走向真实可用性检验",
+      "articles": [
+        {
+          "title": "I’m ready to hand my inbox over to AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "source": "The Verge AI",
+          "ai_summary": "The Verge 作者分享将邮箱管理完全交给 AI 的体验，涉及 Gmail AI、Meta Muse、ChatGPT 与 Dots 等产品。文章展示了 AI 代理在真实日常场景中的可用性与局限，是面向用户的 AI 产品落地案例。"
+        }
+      ],
+      "narrative": "将邮箱完全交给 AI 代理的体验记录，说明代理型产品正从功能演示进入真实生活场景的可用性检验。用户愿意交出高敏感度的个人通信，意味着信任与可控性将成为代理产品规模化的关键变量。",
+      "tension": null
+    },
+    {
+      "name": "DeepSeek 的工程文化：中国 AI 公司的内部视角",
+      "articles": [
+        {
+          "title": "The Mind of a DeepSeek Engineer",
+          "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "source": "Hacker News",
+          "ai_summary": "一篇深入介绍 DeepSeek 工程师思维方式与工作方法的文章，在 HN 获得 161 条评论、293 分。它为理解这家中国 AI 公司的技术路线与工程文化提供了少见的内部视角。"
+        }
+      ],
+      "narrative": "对 DeepSeek 工程师思维方式与工作方法的深入介绍，提供了理解其技术路线与工程文化的少见内部视角。在西方厂商信任争议升温的背景下，这类内容有助于观察不同组织文化如何塑造模型能力与产品选择。",
+      "tension": null
+    }
+  ],
+  "key_signal": "今天最重要的变化是：Anthropic 的隐藏检测组件与封号指控已从技术争议升级为社区主导的用户迁移行动，AI 产品的隐私与透明度首次成为可量化的用户流失风险。",
+  "cross_theme_connection": "Anthropic 因隐藏组件与封号指控遭遇信任崩塌，而 Google 选择主动为 Gemini 加装安全护栏，两者形成鲜明对照：被动暴露与被主动披露，正在重新定义模型厂商的信任成本；同时，用户愿意把邮箱交给 AI 代理，说明信任仍是代理产品落地的核心前提，而非技术能力本身。"
+}
