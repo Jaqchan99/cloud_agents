@@ -1,72 +1,72 @@
 {
-  "date": "2026-12-29",
-  "question": "当 AI 产品为了安全或合规而内置用户不可见的检测组件时，用户应如何判断这是“必要的防护”还是“越界的监控”？企业又该用什么样的透明度标准来换取用户的持续信任？",
-  "context": "Claude Desktop 被曝植入隐藏检测组件后，HN 上迅速出现自查工具和“DeClaude”迁移呼吁，说明一旦透明度失守，安全措施本身就会变成用户流失的导火索；这对所有在端侧部署 AI 代理的厂商都是一个可预见的信任考题。",
+  "date": "2026-12-30",
+  "question": "当 2.6GB 的 Marlin-4B 在 115 tokens/s 下宣称超越 24B 模型、254KB 的 Kanti TTS 仅靠 CPU 就能运行，端侧小模型是否正在改写“能力必须靠规模堆出来”的行业共识？如果这一趋势成立，2027 年“使用更便宜、构建更昂贵”的预测还站得住脚吗？",
+  "context": "今日资讯同时出现两个极端轻量化的开源模型，以及 TechCrunch 关于“AI 使用成本下降、构建成本上升”的预测。前者暗示推理侧可能不需要巨额基础设施，后者则假设前沿实验室仍掌握定价权——两者对行业成本结构和竞争格局的判断存在张力，值得深入辨析。",
   "related_articles": [
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "source": "Hacker News",
-      "link": ""
+      "link": "https://news.ycombinator.com/"
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
       "source": "Hacker News",
-      "link": ""
+      "link": "https://news.ycombinator.com/"
     },
     {
-      "title": "Time to DeClaude",
-      "source": "Hacker News",
-      "link": ""
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/"
     }
   ],
   "all_articles": [
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "source": "Hacker News",
-      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "ai_summary": "Anthropic 工程师在社交媒体上确认 Claude Desktop 中植入了“木马”式隐藏检测组件，引发 HN 大规模讨论（765 条评论、2927 分）。这一事件直接冲击 Claude 桌面产品的用户信任，是本周 AI 产品安全领域最受关注的争议。"
+      "link": "https://github.com/simeronAI/marlin",
+      "ai_summary": "开源项目 Marlin-4B 是一个仅 2.6GB 的轻量模型，宣称在 115 tokens/s 的推理速度下性能超过 Mistral 24B 和 Gemma 12B。它以极小的体积和高速推理展示了端侧部署的潜力，在 HN 上获得 437 分和 114 条评论，是今日最受关注的开源模型进展之一。"
     },
     {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "source": "Hacker News",
-      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "ai_summary": "有研究者指控 Anthropic 窃取研究人员成果并封禁其账号，相关推文在 HN 获得 535 条评论、1834 分的高热度。该争议与 Claude Desktop 隐藏组件事件叠加，使 Anthropic 的产品伦理与用户政策成为焦点。"
-    },
-    {
-      "title": "Time to DeClaude",
-      "source": "Hacker News",
-      "link": "https://de-claude.net/",
-      "ai_summary": "“DeClaude”网站呼吁用户卸载或迁移出 Claude 生态，在 HN 获得 267 条评论、1238 分，是本周热度最高的社区行动之一。它反映出 Claude Desktop 隐藏检测与账号封禁争议已转化为实际的用户流失压力。"
-    },
-    {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "source": "Hacker News",
-      "link": "https://github.com/LayoutXML/Umber-Finch-check",
-      "ai_summary": "开源工具 Umber-Finch-check 可检测 Claude Desktop 的隐藏设备检查是否在你的电脑上运行过，HN 得分 694、评论 237。它为普通用户提供了自查手段，是围绕 Claude 桌面端隐私争议的实用配套工具。"
-    },
-    {
-      "title": "Fraude – Anthropic Wall of Shame",
-      "source": "Hacker News",
-      "link": "https://edison-land.github.io/fraude/?lang=en",
-      "ai_summary": "“Fraude”网站以“耻辱墙”形式汇总 Anthropic 相关的欺诈与不当行为指控，HN 得分 408、评论 86。该页面是社区对 Anthropic 争议事件的集中记录，可作为追踪后续进展的入口。"
-    },
-    {
-      "title": "The Mind of a DeepSeek Engineer",
-      "source": "Hacker News",
-      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "ai_summary": "一篇深入介绍 DeepSeek 工程师思维方式与工作方法的文章，在 HN 获得 161 条评论、293 分。它为理解这家中国 AI 公司的技术路线与工程文化提供了少见的内部视角。"
-    },
-    {
-      "title": "I’m ready to hand my inbox over to AI",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
       "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "ai_summary": "The Verge 作者分享将邮箱管理完全交给 AI 的体验，涉及 Gmail AI、Meta Muse、ChatGPT 与 Dots 等产品。文章展示了 AI 代理在真实日常场景中的可用性与局限，是面向用户的 AI 产品落地案例。"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "ai_summary": "Anthropic 推出 Claude 版办公套件（类似 Google Docs/Slides），让用户直接在 Claude 内创建和分享文档。这标志着 AI 助手向完整办公生产力产品延伸，也引发了对“AI 生成内容泛滥”的讨论，是面向用户的重要产品发布。"
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "source": "Hacker News",
+      "link": "https://kantiai.com/",
+      "ai_summary": "Kanti TTS 是一个仅 254KB、纯 CPU 运行的开源神经语音合成模型，无需 GPU 即可部署。它把高质量 TTS 的门槛降到极低，适合端侧和资源受限场景，在 HN 获得 212 分和 77 条评论。"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "ai_summary": "Anthropic 在用户强烈反对后，从 Claude Desktop 应用中移除了一个静默扫描用户设备信息的模块（代号 Umber Finch）。这是 AI 产品隐私争议的重要进展，也反映出用户对 AI 客户端数据采集行为的敏感度上升。"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "ai_summary": "Google 宣布为 Gemini 增加防护机制，防止模型在生成代码时削弱加密实现。这是主流模型厂商针对高风险能力主动加装安全护栏的具体产品更新，对开发者使用 Gemini 编写安全相关代码有直接影响。"
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "ai_summary": "TechCrunch 汇总投资人和创始人的预测：2027 年 AI 使用成本将下降，但构建基础设施的成本上升，前沿实验室的定价权将承压。这直接关系到 AI 产品的价格变化和行业竞争格局，是理解明年市场走向的关键参考。"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "ai_summary": "小鹏汽车 CEO 何小鹏表示，预计三到四年内其人形机器人业务的利润将超过汽车业务。这体现了中国车企将 AI 机器人作为新增长曲线的战略押注，是具身智能商业化的重要信号。"
+    },
+    {
+      "title": "Hugging Face 新模型：jalenluorion/DeepSeek-V4.1-Flash-prefetchable-store",
+      "source": "Hugging Face Models",
+      "link": "https://huggingface.co/jalenluorion/DeepSeek-V4.1-Flash-prefetchable-store",
+      "ai_summary": "Hugging Face 上出现 DeepSeek-V4.1-Flash 相关模型仓库，指向 DeepSeek 新一代 Flash 系列模型的发布或变体。DeepSeek 的 Flash 系列以高性价比推理著称，该条目值得关注其是否带来新的能力或部署优化。"
+    },
+    {
+      "title": "Hugging Face 新模型：momol1356/NemoChonk-Nano-95B-A7B-Preview",
+      "source": "Hugging Face Models",
+      "link": "https://huggingface.co/momol1356/NemoChonk-Nano-95B-A7B-Preview",
+      "ai_summary": "这是一个 image-text-to-text 多模态模型预览版，命名显示为 95B 总参数、A7B 激活的 MoE 架构。它代表多模态大模型在稀疏激活方向上的新尝试，值得关注其实际推理效率与多模态能力。"
     }
   ],
   "answered": false

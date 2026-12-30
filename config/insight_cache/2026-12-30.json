@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-30",
+  "language": "zh",
+  "article_count": 8,
+  "themes": [
+    {
+      "name": "端侧极简模型与稀疏激活的效率竞赛",
+      "articles": [
+        {
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "link": "https://github.com/simeronAI/marlin",
+          "source": "Hacker News",
+          "ai_summary": "开源项目 Marlin-4B 是一个仅 2.6GB 的轻量模型，宣称在 115 tokens/s 的推理速度下性能超过 Mistral 24B 和 Gemma 12B。它以极小的体积和高速推理展示了端侧部署的潜力，在 HN 上获得 437 分和 114 条评论，是今日最受关注的开源模型进展之一。"
+        },
+        {
+          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+          "link": "https://kantiai.com/",
+          "source": "Hacker News",
+          "ai_summary": "Kanti TTS 是一个仅 254KB、纯 CPU 运行的开源神经语音合成模型，无需 GPU 即可部署。它把高质量 TTS 的门槛降到极低，适合端侧和资源受限场景，在 HN 获得 212 分和 77 条评论。"
+        },
+        {
+          "title": "Hugging Face 新模型：jalenluorion/DeepSeek-V4.1-Flash-prefetchable-store",
+          "link": "https://huggingface.co/jalenluorion/DeepSeek-V4.1-Flash-prefetchable-store",
+          "source": "Hugging Face Models",
+          "ai_summary": "Hugging Face 上出现 DeepSeek-V4.1-Flash 相关模型仓库，指向 DeepSeek 新一代 Flash 系列模型的发布或变体。DeepSeek 的 Flash 系列以高性价比推理著称，该条目值得关注其是否带来新的能力或部署优化。"
+        },
+        {
+          "title": "Hugging Face 新模型：momol1356/NemoChonk-Nano-95B-A7B-Preview",
+          "link": "https://huggingface.co/momol1356/NemoChonk-Nano-95B-A7B-Preview",
+          "source": "Hugging Face Models",
+          "ai_summary": "这是一个 image-text-to-text 多模态模型预览版，命名显示为 95B 总参数、A7B 激活的 MoE 架构。它代表多模态大模型在稀疏激活方向上的新尝试，值得关注其实际推理效率与多模态能力。"
+        }
+      ],
+      "narrative": "开源社区正在从两个方向同时压缩 AI 的部署成本：一端是 Marlin-4B 和 Kanti TTS 这类以 KB/GB 级体积在端侧 CPU 上跑出可用性能的极简模型，另一端是 DeepSeek Flash 与 95B-A7B MoE 这类用稀疏激活换取推理效率的大模型架构。两者共同指向同一个判断——模型能力与推理成本正在脱钩，部署门槛的下降比参数规模的竞赛更能改变实际采用曲线。",
+      "tension": "Marlin-4B 宣称以 2.6GB 体积超越 Mistral 24B 和 Gemma 12B，这类“小模型吊打大模型”的基准声明历来缺乏独立复现，与同主题中 MoE 模型依靠 95B 总参数维持能力的路线形成方法论上的对立：前者押注极致压缩，后者押注稀疏扩展，谁代表真实效率前沿尚无定论。"
+    },
+    {
+      "name": "AI 助手向办公生产力产品延伸与随之而来的信任成本",
+      "articles": [
+        {
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "source": "The Verge AI",
+          "ai_summary": "Anthropic 推出 Claude 版办公套件（类似 Google Docs/Slides），让用户直接在 Claude 内创建和分享文档。这标志着 AI 助手向完整办公生产力产品延伸，也引发了对“AI 生成内容泛滥”的讨论，是面向用户的重要产品发布。"
+        },
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "The Verge AI",
+          "ai_summary": "Anthropic 在用户强烈反对后，从 Claude Desktop 应用中移除了一个静默扫描用户设备信息的模块（代号 Umber Finch）。这是 AI 产品隐私争议的重要进展，也反映出用户对 AI 客户端数据采集行为的敏感度上升。"
+        }
+      ],
+      "narrative": "Anthropic 同日推进两件方向相反的事：一边把 Claude 从对话助手扩展成文档与幻灯片的生产力套件，一边在用户抗议下撤掉静默扫描设备的 Umber Finch 模块。这说明头部 AI 公司正把竞争焦点从模型能力转向工作流入口，但每深入一层用户环境，就必须为数据边界支付更高的信任成本。",
+      "tension": "同一家公司在同一天既要求用户把更多工作内容搬进 Claude，又因越界采集被迫回退——产品扩张的野心与用户对数据边界的敏感度正面冲突，也暴露出“AI 办公套件”叙事中效率收益与内容泛滥（slopification）批评之间的根本分歧。"
+    },
+    {
+      "name": "AI 经济学拐点：使用变便宜、建设变昂贵",
+      "articles": [
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "source": "TechCrunch AI",
+          "ai_summary": "TechCrunch 汇总投资人和创始人的预测：2027 年 AI 使用成本将下降，但构建基础设施的成本上升，前沿实验室的定价权将承压。这直接关系到 AI 产品的价格变化和行业竞争格局，是理解明年市场走向的关键参考。"
+        }
+      ],
+      "narrative": "投资人共识正在形成一个新的剪刀差：推理侧价格持续下行，而算力与基础设施建设成本上行，前沿实验室的定价权因此被两头挤压。这意味着 2027 年的竞争关键不再是模型能力领先，而是谁能在成本结构恶化时仍保住毛利。",
+      "tension": null
+    },
+    {
+      "name": "具身智能的盈利押注：机器人成为车企的第二增长曲线",
+      "articles": [
+        {
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "source": "TechCrunch AI",
+          "ai_summary": "小鹏汽车 CEO 何小鹏表示，预计三到四年内其人形机器人业务的利润将超过汽车业务。这体现了中国车企将 AI 机器人作为新增长曲线的战略押注，是具身智能商业化的重要信号。"
+        }
+      ],
+      "narrative": "何小鹏给出三到四年内人形机器人利润超过汽车的时间表，把具身智能从技术演示推向财务叙事。中国车企正利用制造与供应链能力，把机器人当作比整车更轻、更可复用的利润来源。",
+      "tension": null
+    }
+  ],
+  "key_signal": "今天最重要的变化是 AI 的成本曲线出现分叉——端侧极简模型把推理门槛压到 KB/GB 级，而基础设施投入仍在攀升，头部实验室的定价权与产品入口之争同时进入承压期。",
+  "cross_theme_connection": "端侧极简模型与“使用变便宜”的宏观预测互为印证，共同削弱前沿实验室的定价权；而 Anthropic 一边扩张办公入口、一边因隐私越界被迫回退，说明在成本下行周期里，用户信任而非模型能力正成为新的竞争壁垒；具身智能则是把这份成本优势转化为实体利润的下一步押注。"
+}
