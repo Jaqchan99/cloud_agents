@@ -1,72 +1,72 @@
 {
-  "date": "2026-12-30",
-  "question": "当 2.6GB 的 Marlin-4B 在 115 tokens/s 下宣称超越 24B 模型、254KB 的 Kanti TTS 仅靠 CPU 就能运行，端侧小模型是否正在改写“能力必须靠规模堆出来”的行业共识？如果这一趋势成立，2027 年“使用更便宜、构建更昂贵”的预测还站得住脚吗？",
-  "context": "今日资讯同时出现两个极端轻量化的开源模型，以及 TechCrunch 关于“AI 使用成本下降、构建成本上升”的预测。前者暗示推理侧可能不需要巨额基础设施，后者则假设前沿实验室仍掌握定价权——两者对行业成本结构和竞争格局的判断存在张力，值得深入辨析。",
+  "date": "2026-12-31",
+  "question": "当 Claude 这样的 AI 助手从“回答问题”演进为“替你创建文档、管理设备、融入工作流”的办公平台时，用户该用什么标准来判断这种深度嵌入是效率提升还是“工作场所劣质化”（slopification）？在隐私透明度（如 Umber Finch 事件）和功能留存率（如 Google Pixel AI 功能被移除）都存疑的情况下，你会如何划定自己愿意让 AI 接管的工作边界？",
+  "context": "AI 助手正从对话工具快速演变为办公生产力平台，但 Anthropic 静默收集设备信息的争议和 Google 反复下线 Pixel AI 功能表明，深度嵌入与用户信任之间的张力正在加剧。这个问题关系到每个知识工作者如何在效率、隐私和产品可靠性之间做出实际取舍。",
   "related_articles": [
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "source": "Hacker News",
-      "link": "https://news.ycombinator.com/"
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "source": "The Verge AI",
+      "link": ""
     },
     {
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "source": "Hacker News",
-      "link": "https://news.ycombinator.com/"
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "The Verge AI",
+      "link": ""
     },
     {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/"
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "source": "The Verge AI",
+      "link": ""
     }
   ],
   "all_articles": [
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "title": "SpaceX used Anthropic AI to train Grok",
       "source": "Hacker News",
-      "link": "https://github.com/simeronAI/marlin",
-      "ai_summary": "开源项目 Marlin-4B 是一个仅 2.6GB 的轻量模型，宣称在 115 tokens/s 的推理速度下性能超过 Mistral 24B 和 Gemma 12B。它以极小的体积和高速推理展示了端侧部署的潜力，在 HN 上获得 437 分和 114 条评论，是今日最受关注的开源模型进展之一。"
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "ai_summary": "据《纽约时报》报道，SpaceX 曾使用 Anthropic 的 AI 技术来训练 Grok 模型，这一跨公司合作引发广泛讨论。该消息在 HN 获得 443 分和 377 条评论，是当日热度最高的 AI 话题，反映出头部 AI 公司之间复杂的竞争与合作关系。"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "Hacker News",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "ai_summary": "这是一篇以直观可视化方式讲解大语言模型工作原理的指南，在 HN 获得 709 分和 157 条评论，热度极高。内容帮助开发者和普通读者理解 LLM 的核心机制，是当日最具传播价值的科普类 AI 内容。"
     },
     {
       "title": "Claude’s office suite is a logical step toward workplace slopification",
       "source": "The Verge AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "ai_summary": "Anthropic 推出 Claude 版办公套件（类似 Google Docs/Slides），让用户直接在 Claude 内创建和分享文档。这标志着 AI 助手向完整办公生产力产品延伸，也引发了对“AI 生成内容泛滥”的讨论，是面向用户的重要产品发布。"
-    },
-    {
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "source": "Hacker News",
-      "link": "https://kantiai.com/",
-      "ai_summary": "Kanti TTS 是一个仅 254KB、纯 CPU 运行的开源神经语音合成模型，无需 GPU 即可部署。它把高质量 TTS 的门槛降到极低，适合端侧和资源受限场景，在 HN 获得 212 分和 77 条评论。"
+      "ai_summary": "Anthropic 推出 Claude 版办公套件（类似 Google Docs 的文档与幻灯片功能），The Verge 评论认为这是 Claude 深度融入工作场景的合理延伸。该产品让用户可在 Claude 内直接创建可分享文档，标志着 AI 助手向办公生产力平台演进。"
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "source": "The Verge AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "ai_summary": "Anthropic 在用户强烈反对后，从 Claude Desktop 应用中移除了一个静默扫描用户设备信息的模块（代号 Umber Finch）。这是 AI 产品隐私争议的重要进展，也反映出用户对 AI 客户端数据采集行为的敏感度上升。"
+      "ai_summary": "Anthropic 在遭到用户强烈反对后，移除了 Claude Desktop 应用中一个名为 Umber Finch 的模块，该模块曾静默收集部分用户设备信息。这一事件凸显 AI 产品在隐私透明度上的争议，也显示用户反馈对产品决策的实际影响。"
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "ai_summary": "TechCrunch 汇总投资人和创始人的预测：2027 年 AI 使用成本将下降，但构建基础设施的成本上升，前沿实验室的定价权将承压。这直接关系到 AI 产品的价格变化和行业竞争格局，是理解明年市场走向的关键参考。"
+      "ai_summary": "TechCrunch 汇总投资人与创始人对 2027 年的预测：AI 使用成本将持续下降，但构建成本上升，基础设施趋于整合，前沿实验室的定价权面临压力。文章分析了这些趋势将如何重塑 AI 公司的竞争格局与投资方向。"
     },
     {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "ai_summary": "小鹏汽车 CEO 何小鹏表示，预计三到四年内其人形机器人业务的利润将超过汽车业务。这体现了中国车企将 AI 机器人作为新增长曲线的战略押注，是具身智能商业化的重要信号。"
-    },
-    {
-      "title": "Hugging Face 新模型：jalenluorion/DeepSeek-V4.1-Flash-prefetchable-store",
+      "title": "Hugging Face 新模型：malaiwah/MiniCPM5-15B-A2.5B-FLARE",
       "source": "Hugging Face Models",
-      "link": "https://huggingface.co/jalenluorion/DeepSeek-V4.1-Flash-prefetchable-store",
-      "ai_summary": "Hugging Face 上出现 DeepSeek-V4.1-Flash 相关模型仓库，指向 DeepSeek 新一代 Flash 系列模型的发布或变体。DeepSeek 的 Flash 系列以高性价比推理著称，该条目值得关注其是否带来新的能力或部署优化。"
+      "link": "https://huggingface.co/malaiwah/MiniCPM5-15B-A2.5B-FLARE",
+      "ai_summary": "Hugging Face 上发布 MiniCPM5-15B-A2.5B-FLARE 文本生成模型，采用 15B 总参数、2.5B 激活参数的稀疏架构。该模型延续 MiniCPM 系列的高效路线，适合在有限算力下部署文本生成任务。"
     },
     {
-      "title": "Hugging Face 新模型：momol1356/NemoChonk-Nano-95B-A7B-Preview",
+      "title": "Hugging Face 新模型：mradermacher/Smaug-Qwen4-35B-A3B-Faithful-v2-i1-GGUF",
       "source": "Hugging Face Models",
-      "link": "https://huggingface.co/momol1356/NemoChonk-Nano-95B-A7B-Preview",
-      "ai_summary": "这是一个 image-text-to-text 多模态模型预览版，命名显示为 95B 总参数、A7B 激活的 MoE 架构。它代表多模态大模型在稀疏激活方向上的新尝试，值得关注其实际推理效率与多模态能力。"
+      "link": "https://huggingface.co/mradermacher/Smaug-Qwen4-35B-A3B-Faithful-v2-i1-GGUF",
+      "ai_summary": "mradermacher 发布 Smaug-Qwen4-35B-A3B-Faithful-v2 的 GGUF 量化版本，基于 Qwen4 的 35B 总参数、3B 激活 MoE 架构。GGUF 格式便于本地推理部署，为社区提供了可直接运行的大模型选择。"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "ai_summary": "Google 宣布移除 Pixel 手机上曾大力宣传的 Camera Coach AI 拍照辅助功能，并通过邮件通知用户。这是 Google 近期下线的又一项 Pixel AI 功能，反映出消费级 AI 功能在落地与留存上的挑战。"
     }
   ],
   "answered": false
