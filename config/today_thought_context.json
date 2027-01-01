@@ -1,72 +1,72 @@
 {
-  "date": "2026-12-31",
-  "question": "当 Claude 这样的 AI 助手从“回答问题”演进为“替你创建文档、管理设备、融入工作流”的办公平台时，用户该用什么标准来判断这种深度嵌入是效率提升还是“工作场所劣质化”（slopification）？在隐私透明度（如 Umber Finch 事件）和功能留存率（如 Google Pixel AI 功能被移除）都存疑的情况下，你会如何划定自己愿意让 AI 接管的工作边界？",
-  "context": "AI 助手正从对话工具快速演变为办公生产力平台，但 Anthropic 静默收集设备信息的争议和 Google 反复下线 Pixel AI 功能表明，深度嵌入与用户信任之间的张力正在加剧。这个问题关系到每个知识工作者如何在效率、隐私和产品可靠性之间做出实际取舍。",
+  "date": "2027-01-01",
+  "question": "当关闭“训练与数据分析”开关后，ChatGPT 桌面端仍上传本地代码，而 Anthropic 又因反对声移除静默扫描模块——在这样的现实下，你是否还愿意把 AI 编程助手接入真实的生产代码库？如果愿意，你会设置哪些可验证的边界条件？",
+  "context": "同一天内出现了多起桌面端 AI 工具隐私边界争议：开关失效的代码上传、静默设备扫描被回滚、以及社区公开证据材料。这说明“隐私设置”与实际数据行为之间可能存在落差，直接影响开发者对本地 AI 工具的信任与采用决策。",
   "related_articles": [
     {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "source": "The Verge AI",
-      "link": ""
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "Hacker News",
+      "link": "https://news.ycombinator.com/"
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "source": "The Verge AI",
-      "link": ""
+      "link": "https://www.theverge.com/ai-artificial-intelligence"
     },
     {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "source": "The Verge AI",
-      "link": ""
+      "title": "Claude Sift Beacon Evidence",
+      "source": "Hacker News",
+      "link": "https://news.ycombinator.com/"
     }
   ],
   "all_articles": [
     {
-      "title": "SpaceX used Anthropic AI to train Grok",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "source": "Hacker News",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "ai_summary": "据《纽约时报》报道，SpaceX 曾使用 Anthropic 的 AI 技术来训练 Grok 模型，这一跨公司合作引发广泛讨论。该消息在 HN 获得 443 分和 377 条评论，是当日热度最高的 AI 话题，反映出头部 AI 公司之间复杂的竞争与合作关系。"
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "ai_summary": "有开发者发现，即使关闭了训练与数据分析开关，ChatGPT 桌面端仍会上传本地代码，引发广泛关注（HN 得分 1291）。这直接关系到 AI 编程工具的实际隐私边界，对依赖桌面客户端的开发者具有重要警示意义。"
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
       "source": "Hacker News",
-      "link": "https://www.jonathanlhuang.com/llms/",
-      "ai_summary": "这是一篇以直观可视化方式讲解大语言模型工作原理的指南，在 HN 获得 709 分和 157 条评论，热度极高。内容帮助开发者和普通读者理解 LLM 的核心机制，是当日最具传播价值的科普类 AI 内容。"
+      "link": "https://twitter.com/thdxr/status/2138493207973376212",
+      "ai_summary": "用户发现 Claude Opus 5.6 会拒绝处理涉及 Anthropic 或 CEO Dario 的玩笑内容，相关讨论在 HN 获得 319 分、125 条评论。这反映了新版本模型在内容策略上的明显收紧，是观察前沿模型对齐与审查边界的重要案例。"
     },
     {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "ai_summary": "Anthropic 推出 Claude 版办公套件（类似 Google Docs 的文档与幻灯片功能），The Verge 评论认为这是 Claude 深度融入工作场景的合理延伸。该产品让用户可在 Claude 内直接创建可分享文档，标志着 AI 助手向办公生产力平台演进。"
+      "title": "Claude Sift Beacon Evidence",
+      "source": "Hacker News",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "ai_summary": "一个开源项目整理并公开了与 Claude 相关的证据材料，在 HN 获得 622 分、532 条评论，成为当日最热讨论之一。该项目为社区审视 Claude 的行为与透明度提供了可核查的原始材料。"
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "source": "The Verge AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "ai_summary": "Anthropic 在遭到用户强烈反对后，移除了 Claude Desktop 应用中一个名为 Umber Finch 的模块，该模块曾静默收集部分用户设备信息。这一事件凸显 AI 产品在隐私透明度上的争议，也显示用户反馈对产品决策的实际影响。"
+      "ai_summary": "Anthropic 在遭到强烈反对后，移除了 Claude 桌面端中一个会静默扫描用户设备信息的模块。这是 AI 产品隐私争议直接推动功能回滚的典型案例，对桌面端 AI 工具的设计具有参考价值。"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "ai_summary": "Claude 推出了类似 Google Docs 的文档与幻灯片办公套件，把 AI 生成内容直接嵌入可共享的办公文档中。这标志着 AI 助手正从对话工具向办公生产力产品延伸，也引发了关于“AI 内容泛滥”的讨论。"
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "ai_summary": "TechCrunch 汇总投资人与创始人对 2027 年的预测：AI 使用成本将持续下降，但构建成本上升，基础设施趋于整合，前沿实验室的定价权面临压力。文章分析了这些趋势将如何重塑 AI 公司的竞争格局与投资方向。"
+      "ai_summary": "投资人与创始人预测 2027 年 AI 使用成本将下降，但基础设施与训练投入会更昂贵，前沿实验室的定价权将承压。这直接关系到 AI 产品的价格走势与行业竞争格局，是判断未来一年成本结构的关键参考。"
     },
     {
-      "title": "Hugging Face 新模型：malaiwah/MiniCPM5-15B-A2.5B-FLARE",
-      "source": "Hugging Face Models",
-      "link": "https://huggingface.co/malaiwah/MiniCPM5-15B-A2.5B-FLARE",
-      "ai_summary": "Hugging Face 上发布 MiniCPM5-15B-A2.5B-FLARE 文本生成模型，采用 15B 总参数、2.5B 激活参数的稀疏架构。该模型延续 MiniCPM 系列的高效路线，适合在有限算力下部署文本生成任务。"
-    },
-    {
-      "title": "Hugging Face 新模型：mradermacher/Smaug-Qwen4-35B-A3B-Faithful-v2-i1-GGUF",
-      "source": "Hugging Face Models",
-      "link": "https://huggingface.co/mradermacher/Smaug-Qwen4-35B-A3B-Faithful-v2-i1-GGUF",
-      "ai_summary": "mradermacher 发布 Smaug-Qwen4-35B-A3B-Faithful-v2 的 GGUF 量化版本，基于 Qwen4 的 35B 总参数、3B 激活 MoE 架构。GGUF 格式便于本地推理部署，为社区提供了可直接运行的大模型选择。"
-    },
-    {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "source": "The Verge AI",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "ai_summary": "Google 宣布移除 Pixel 手机上曾大力宣传的 Camera Coach AI 拍照辅助功能，并通过邮件通知用户。这是 Google 近期下线的又一项 Pixel AI 功能，反映出消费级 AI 功能在落地与留存上的挑战。"
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "ai_summary": "据报道，FBI 正在调查一起针对 Google 的网络攻击，黑客窃取了两款新发布 Gemini 模型的代码。这是涉及前沿模型知识产权与安全的重大事件，可能影响 Gemini 系列的发布节奏与安全策略。"
+    },
+    {
+      "title": "Hugging Face 新模型：yuuns/Qwen3.5-4B-DKL-GGUF",
+      "source": "Hugging Face Models",
+      "link": "https://huggingface.co/yuuns/Qwen3.5-4B-DKL-GGUF",
+      "ai_summary": "Hugging Face 上出现了 Qwen3.5-4B 的 GGUF 量化版本，便于在本地设备上以较低资源运行。Qwen3.5 属于较新的模型系列，该量化版本对本地部署与推理场景具有实际用途。"
     }
   ],
   "answered": false

@@ -1,0 +1,85 @@
+{
+  "date": "2027-01-01",
+  "language": "zh",
+  "article_count": 8,
+  "themes": [
+    {
+      "name": "AI 桌面端的隐私信任危机",
+      "articles": [
+        {
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "source": "Hacker News",
+          "ai_summary": "有开发者发现，即使关闭了训练与数据分析开关，ChatGPT 桌面端仍会上传本地代码，引发广泛关注（HN 得分 1291）。这直接关系到 AI 编程工具的实际隐私边界，对依赖桌面客户端的开发者具有重要警示意义。"
+        },
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "The Verge AI",
+          "ai_summary": "Anthropic 在遭到强烈反对后，移除了 Claude 桌面端中一个会静默扫描用户设备信息的模块。这是 AI 产品隐私争议直接推动功能回滚的典型案例，对桌面端 AI 工具的设计具有参考价值。"
+        }
+      ],
+      "narrative": "两家头部 AI 公司的桌面客户端同时暴露出「用户开关与实际行为不一致」的问题：OpenAI 的隐私开关被指形同虚设，Anthropic 则因静默设备扫描被迫回滚功能。这说明桌面端 AI 工具正从功能竞争转向信任竞争，隐私边界已成为产品能否被开发者接受的前置条件，而非事后补救项。",
+      "tension": "Anthropic 的案例显示社区压力可以迫使功能回滚，而 ChatGPT 桌面端的上传行为仍未被官方回应，形成「一家已纠错、一家仍存疑」的对比；同时，Anthropic 在隐私上让步，却在内容审查上收紧（见另一主题），说明其治理逻辑并不一致。"
+    },
+    {
+      "name": "前沿模型的对齐边界与透明度争议",
+      "articles": [
+        {
+          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "link": "https://twitter.com/thdxr/status/2138493207973376212",
+          "source": "Hacker News",
+          "ai_summary": "用户发现 Claude Opus 5.6 会拒绝处理涉及 Anthropic 或 CEO Dario 的玩笑内容，相关讨论在 HN 获得 319 分、125 条评论。这反映了新版本模型在内容策略上的明显收紧，是观察前沿模型对齐与审查边界的重要案例。"
+        },
+        {
+          "title": "Claude Sift Beacon Evidence",
+          "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "source": "Hacker News",
+          "ai_summary": "一个开源项目整理并公开了与 Claude 相关的证据材料，在 HN 获得 622 分、532 条评论，成为当日最热讨论之一。该项目为社区审视 Claude 的行为与透明度提供了可核查的原始材料。"
+        }
+      ],
+      "narrative": "社区正在用两种方式审视前沿模型：一是通过具体行为测试发现模型对自身公司相关话题的回避，二是通过开源证据库把模型行为变成可核查的公共材料。这标志着对齐与审查问题正从实验室内部议题转变为社区可审计的公共议题，模型厂商的「黑箱治理」空间在收窄。",
+      "tension": "Anthropic 一边在隐私争议中向社区压力低头回滚功能，一边却在内容策略上收紧到连自家 CEO 的玩笑都拒绝处理，形成「对外部监督让步、对内部话题防守」的双重标准，这恰恰是社区证据项目要追问的核心。"
+    },
+    {
+      "name": "AI 办公套件与内容泛滥",
+      "articles": [
+        {
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "source": "The Verge AI",
+          "ai_summary": "Claude 推出了类似 Google Docs 的文档与幻灯片办公套件，把 AI 生成内容直接嵌入可共享的办公文档中。这标志着 AI 助手正从对话工具向办公生产力产品延伸，也引发了关于“AI 内容泛滥”的讨论。"
+        }
+      ],
+      "narrative": "Claude 从对话助手延伸为办公套件，意味着 AI 厂商开始直接争夺文档与幻灯片这一高频工作场景。产品形态的变化不只是功能扩张，更把「AI 生成内容」变成默认的协作产物，从而放大了内容质量与信息过载的治理难题。",
+      "tension": null
+    },
+    {
+      "name": "成本结构与模型安全的外部冲击",
+      "articles": [
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "source": "TechCrunch AI",
+          "ai_summary": "投资人与创始人预测 2027 年 AI 使用成本将下降，但基础设施与训练投入会更昂贵，前沿实验室的定价权将承压。这直接关系到 AI 产品的价格走势与行业竞争格局，是判断未来一年成本结构的关键参考。"
+        },
+        {
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "source": "The Verge AI",
+          "ai_summary": "据报道，FBI 正在调查一起针对 Google 的网络攻击，黑客窃取了两款新发布 Gemini 模型的代码。这是涉及前沿模型知识产权与安全的重大事件，可能影响 Gemini 系列的发布节奏与安全策略。"
+        },
+        {
+          "title": "Hugging Face 新模型：yuuns/Qwen3.5-4B-DKL-GGUF",
+          "link": "https://huggingface.co/yuuns/Qwen3.5-4B-DKL-GGUF",
+          "source": "Hugging Face Models",
+          "ai_summary": "Hugging Face 上出现了 Qwen3.5-4B 的 GGUF 量化版本，便于在本地设备上以较低资源运行。Qwen3.5 属于较新的模型系列，该量化版本对本地部署与推理场景具有实际用途。"
+        }
+      ],
+      "narrative": "2027 年的成本曲线正在分化：使用端更便宜、构建端更昂贵，而 Gemini 代码被窃事件说明前沿模型的知识产权正成为高价值攻击目标。与此同时，Qwen3.5-4B 的量化版本让本地部署门槛继续下降，三者共同指向一个趋势——模型能力在扩散，但训练与安全成本在向少数实验室集中。",
+      "tension": "「使用更便宜」的预测与「构建更昂贵」的现实之间存在结构性矛盾：如果前沿实验室的定价权承压，它们可能更依赖闭源与安全壁垒来维持投入回报，而代码窃取事件恰好暴露了这种壁垒的脆弱性；本地小模型则从另一侧削弱闭源模型的议价能力。"
+    }
+  ],
+  "key_signal": "今天最重要的变化是：AI 桌面端与前沿模型的「信任赤字」集中爆发——隐私开关失效、静默设备扫描、对自家话题的审查回避与社区证据审计同时出现，说明行业竞争焦点正从能力展示转向可验证的透明度与治理。",
+  "cross_theme_connection": "隐私与对齐争议（主题一、二）正在侵蚀用户对闭源桌面产品的信任，而成本结构变化与本地量化模型的扩散（主题四）恰好提供了替代路径；Gemini 代码被窃则提醒，当模型能力与知识产权高度集中时，安全事件会同时冲击信任与成本两端。"
+}
