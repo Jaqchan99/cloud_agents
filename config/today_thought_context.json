@@ -1,72 +1,72 @@
 {
-  "date": "2027-01-01",
-  "question": "当关闭“训练与数据分析”开关后，ChatGPT 桌面端仍上传本地代码，而 Anthropic 又因反对声移除静默扫描模块——在这样的现实下，你是否还愿意把 AI 编程助手接入真实的生产代码库？如果愿意，你会设置哪些可验证的边界条件？",
-  "context": "同一天内出现了多起桌面端 AI 工具隐私边界争议：开关失效的代码上传、静默设备扫描被回滚、以及社区公开证据材料。这说明“隐私设置”与实际数据行为之间可能存在落差，直接影响开发者对本地 AI 工具的信任与采用决策。",
+  "date": "2027-01-02",
+  "question": "当 Hugging Face 用 Banyan 协议让 Agent 能像人一样检索和调用全球开放数据时，传统的“数据源接入”工作（写爬虫、做 ETL、维护 API 适配层）会被标准化协议取代，还是只是把复杂度转移到了协议治理与数据质量层？你所在团队的 Agent 数据管道，哪些环节最可能先被这类协议重构？",
+  "context": "Agent 的能力上限越来越取决于它能否可靠地触达和调用外部开放数据，而 Banyan 这类标准化发现协议直接冲击了当前以定制集成、人工维护为主的数据接入范式。这决定了未来 Agent 基础设施的竞争焦点是“协议生态”还是“数据治理能力”。",
   "related_articles": [
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "source": "Hacker News",
-      "link": "https://news.ycombinator.com/"
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "HuggingFace Blog",
+      "link": ""
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence"
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "source": "Hacker News",
+      "link": ""
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "source": "Hacker News",
-      "link": "https://news.ycombinator.com/"
+      "title": "Smaug-gemma-4-31B-it-injection-guard-MLX-8bit",
+      "source": "Hugging Face Models",
+      "link": ""
     }
   ],
   "all_articles": [
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "HuggingFace Blog",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "ai_summary": "Hugging Face 发布 Agentic Resource Discovery 1.0 协议及 Banyan 项目，旨在为 AI Agent 提供标准化的开放数据发现与接入能力。该方案让 Agent 能够像人类浏览网页一样检索、理解并调用全球开放数据资源，是 Agent 基础设施层的重要进展。"
+    },
+    {
+      "title": "Hugging Face 新模型：abacusai/Smaug-Qwen4-35B-A3B-Faithful-v2-MLX-8bit",
+      "source": "Hugging Face Models",
+      "link": "https://huggingface.co/abacusai/Smaug-Qwen4-35B-A3B-Faithful-v2-MLX-8bit",
+      "ai_summary": "Abacus.AI 发布 Smaug-Qwen4-35B-A3B-Faithful-v2 的 MLX 8bit 量化版本，基于 Qwen4 35B MoE 架构并针对 Apple Silicon 优化。该系列模型主打忠实性与指令遵循，为本地部署提供了高性能开源选择。"
+    },
+    {
+      "title": "Hugging Face 新模型：PurpleYoba/MiniCPM-o-5_5-Dynamic-Q4_K_XL-GGUF",
+      "source": "Hugging Face Models",
+      "link": "https://huggingface.co/PurpleYoba/MiniCPM-o-5_5-Dynamic-Q4_K_XL-GGUF",
+      "ai_summary": "MiniCPM-o 5.5 多模态模型的 GGUF 动态量化版本发布，支持 Q4_K_XL 精度，可在消费级硬件上运行。MiniCPM-o 系列以端侧多模态能力著称，此次量化进一步降低了本地部署门槛。"
+    },
+    {
+      "title": "Hugging Face 新模型：XeWay/Qwen4-35B-A3B-AutoRound-Native-MXFP4",
+      "source": "Hugging Face Models",
+      "link": "https://huggingface.co/XeWay/Qwen4-35B-A3B-AutoRound-Native-MXFP4",
+      "ai_summary": "Qwen4-35B-A3B MoE 模型的 AutoRound 原生 MXFP4 量化版本发布，面向低精度推理场景优化。MXFP4 是新一代微缩放浮点格式，该版本展示了 Qwen4 在极致量化下的可用性。"
+    },
+    {
+      "title": "Hugging Face 新模型：HirCoir/Neo-Voices",
+      "source": "Hugging Face Models",
+      "link": "https://huggingface.co/HirCoir/Neo-Voices",
+      "ai_summary": "HirCoir 发布 Neo-Voices 文本转语音模型，属于开源 TTS 领域的新增选项。该模型可用于语音合成与配音场景，为开发者提供更多本地化语音生成能力。"
+    },
+    {
+      "title": "Hugging Face 新模型：abacusai/Smaug-gemma-4-31B-it-injection-guard-MLX-8bit",
+      "source": "Hugging Face Models",
+      "link": "https://huggingface.co/abacusai/Smaug-gemma-4-31B-it-injection-guard-MLX-8bit",
+      "ai_summary": "Abacus.AI 发布基于 Gemma 4 31B 的注入防护模型 Smaug-gemma-4-31B-it-injection-guard 的 MLX 8bit 版本，专门用于检测和防御提示注入攻击。该模型将安全防护能力封装为可直接部署的本地模型，适合 Agent 与对话系统的安全加固。"
+    },
+    {
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
       "source": "Hacker News",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "ai_summary": "有开发者发现，即使关闭了训练与数据分析开关，ChatGPT 桌面端仍会上传本地代码，引发广泛关注（HN 得分 1291）。这直接关系到 AI 编程工具的实际隐私边界，对依赖桌面客户端的开发者具有重要警示意义。"
-    },
-    {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "source": "Hacker News",
-      "link": "https://twitter.com/thdxr/status/2138493207973376212",
-      "ai_summary": "用户发现 Claude Opus 5.6 会拒绝处理涉及 Anthropic 或 CEO Dario 的玩笑内容，相关讨论在 HN 获得 319 分、125 条评论。这反映了新版本模型在内容策略上的明显收紧，是观察前沿模型对齐与审查边界的重要案例。"
-    },
-    {
-      "title": "Claude Sift Beacon Evidence",
-      "source": "Hacker News",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "ai_summary": "一个开源项目整理并公开了与 Claude 相关的证据材料，在 HN 获得 622 分、532 条评论，成为当日最热讨论之一。该项目为社区审视 Claude 的行为与透明度提供了可核查的原始材料。"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "ai_summary": "Anthropic 在遭到强烈反对后，移除了 Claude 桌面端中一个会静默扫描用户设备信息的模块。这是 AI 产品隐私争议直接推动功能回滚的典型案例，对桌面端 AI 工具的设计具有参考价值。"
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "ai_summary": "Claude 推出了类似 Google Docs 的文档与幻灯片办公套件，把 AI 生成内容直接嵌入可共享的办公文档中。这标志着 AI 助手正从对话工具向办公生产力产品延伸，也引发了关于“AI 内容泛滥”的讨论。"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "ai_summary": "投资人与创始人预测 2027 年 AI 使用成本将下降，但基础设施与训练投入会更昂贵，前沿实验室的定价权将承压。这直接关系到 AI 产品的价格走势与行业竞争格局，是判断未来一年成本结构的关键参考。"
+      "link": "https://opengamemaster.com/",
+      "ai_summary": "Open Game Master 是一个可自托管的 D&D 跑团服务器，内置 AI 地下城主，能够自动生成剧情、回应玩家行动并主持游戏。该项目展示了 AI 在桌面角色扮演游戏中的实际产品化应用，且强调自托管与数据自主。"
     },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "source": "The Verge AI",
       "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "ai_summary": "据报道，FBI 正在调查一起针对 Google 的网络攻击，黑客窃取了两款新发布 Gemini 模型的代码。这是涉及前沿模型知识产权与安全的重大事件，可能影响 Gemini 系列的发布节奏与安全策略。"
-    },
-    {
-      "title": "Hugging Face 新模型：yuuns/Qwen3.5-4B-DKL-GGUF",
-      "source": "Hugging Face Models",
-      "link": "https://huggingface.co/yuuns/Qwen3.5-4B-DKL-GGUF",
-      "ai_summary": "Hugging Face 上出现了 Qwen3.5-4B 的 GGUF 量化版本，便于在本地设备上以较低资源运行。Qwen3.5 属于较新的模型系列，该量化版本对本地部署与推理场景具有实际用途。"
+      "ai_summary": "FBI 正在调查针对 Google 的网络攻击事件，黑客窃取了两款新发布 Gemini AI 模型的代码。该事件涉及前沿模型知识产权泄露，是 AI 安全领域的重大产品级事故，可能影响 Gemini 后续版本的发布节奏与安全策略。"
     }
   ],
   "answered": false
